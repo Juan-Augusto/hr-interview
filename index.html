@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treino de Entrevista RH — Dev</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Treino de Entrevista — RH</h1>
+    <div class="stats">
+      <span id="progresso">0 / 0</span>
+      <span id="categoriaAtual" class="badge"></span>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="timer-box">
+      <span id="timerDisplay">00:00</span>
+      <div class="timer-controls">
+        <button id="btnStart">Iniciar</button>
+        <button id="btnPause">Pausar</button>
+        <button id="btnReset">Zerar</button>
+      </div>
+    </section>
+
+    <section class="card-area">
+      <div id="card" class="card">
+        <div class="card-face card-front">
+          <p id="perguntaTexto">Carregando...</p>
+          <span class="hint">clique no card pra virar</span>
+        </div>
+        <div class="card-face card-back">
+          <div class="back-block">
+            <h3>Resposta exemplo</h3>
+            <p id="respostaTexto"></p>
+          </div>
+          <div class="back-block">
+            <h3>Template</h3>
+            <p id="templateTexto"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="btnAnterior">◀ Anterior</button>
+      <button id="btnEmbaralhar">🔀 Embaralhar</button>
+      <button id="btnProximo">Próximo ▶</button>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
